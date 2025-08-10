@@ -3,3 +3,10 @@ details.txt
 *.pem
 *.key
 *.csv
+venv/
+.env
+*.pem
+*.key
+*.csv
+AdminUser_accessKeys.csv
+details.txt
