@@ -1,0 +1,23 @@
+{
+  "endpoint": "a1m2b4madbpfs6-ats.iot.eu-north-1.amazonaws.com",
+  "thing_name": "EdgeDevice001",
+  "certificate_path": "aws-iot-certs/device-certificate.pem.crt",
+  "private_key_path": "aws-iot-certs/private-key.pem.key",
+  "root_ca_path": "aws-iot-certs/AmazonRootCA1.pem",
+  "client_id": "thanay-fog-iot-food-beverage-device",
+  "project_topic": "Fog-Enabled IoT Monitoring and Predictive Maintenance for Food and Beverage Manufacturing using Industry and Factory Sensors",
+  "topics": {
+    "edge_preprocessed": "thanay/food-beverage/edge/EdgeDevice001/sensor-data",
+    "fog_anomalies": "thanay/food-beverage/fog/EdgeDevice001/predictive-maintenance",
+    "cloud_ml": "thanay/food-beverage/cloud/EdgeDevice001/ml-analysis",
+    "actuator_responses": "thanay/food-REDACTED_40CH_SECRETes",
+    "ambient_temperature": "thanay/food-beverage/sensors/EdgeDevice001/ambient-temperature",
+    "humidity": "thanay/food-beverage/sensors/EdgeDevice001/humidity",
+    "vibration": "thanay/food-REDACTED_40CH_SECRET",
+    "motor_current": "thanay/food-beverage/sensors/EdgeDevice001/motor-current",
+    "conveyor_load": "thanay/food-beverage/sensors/EdgeDevice001/conveyor-load",
+    "flow_rate": "thanay/food-beverage/sensors/EdgeDevice001/flow-rate",
+    "emergency_alert": "thanay/food-REDACTED_40CH_SECRETcy-alert",
+    "health_notification": "thanay/food-beverage/actuators/EdgeDevice001/health-notification"
+  }
+}

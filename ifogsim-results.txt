@@ -1,0 +1,32 @@
+Starting Food & Beverage Predictive Maintenance Simulation...
+edge-device is shifting biometricModule north.
+Creating cloudModule on device cloud
+Creating healthAnalysisModule on device fog-node
+Creating biometricModule on device fog-node
+0.0 Submitted application food-beverage-predictive-maintenance
+REDACTED_40CH_SECRET=
+============== RESULTS ==================
+REDACTED_40CH_SECRET=
+EXECUTION TIME : 25153
+REDACTED_40CH_SECRET=
+APPLICATION LOOP DELAYS
+REDACTED_40CH_SECRET=
+[VIBRATION, biometricModule, healthAnalysisModule, cloudModule, EMERGENCY_ALERT] ---> 266.96046511628214
+[HUMIDITY, biometricModule, healthAnalysisModule, HEALTH_NOTIFICATION] ---> 313.96797752809334
+REDACTED_40CH_SECRET=
+TUPLE CPU EXECUTION DELAY
+REDACTED_40CH_SECRET=
+HUMIDITY ---> 61.870281765780575
+CONVEYOR_LOAD ---> 70.20570584347752
+FLOW_RATE ---> 64.77283623488158
+AMBIENT_TEMPERATURE ---> 56.399485672209
+_BIOMETRIC_TO_ANALYSIS_ ---> 472.33568554144733
+VIBRATION ---> 50.77653188097679
+_ANALYSIS_TO_CLOUD_ ---> 0.21000000000003638
+MOTOR_CURRENT ---> 56.42313764911565
+REDACTED_40CH_SECRET=
+cloud : Energy Consumed = 3736235.9999999073
+fog-node : Energy Consumed = 298537.50000001106
+edge-device : Energy Consumed = 170000.0
+Cost of execution in cloud = 108988.80000001307
+Total network usage = 27145.1
